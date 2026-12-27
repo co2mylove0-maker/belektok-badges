@@ -1,7 +1,37 @@
 {
+  "custom_badges": {
+    "idea": {
+      "icon_url": "https://raw.githubusercontent.com/co2mylove0-maker/belektok-badges/main/konata_ready.png",
+      "title": "Идея",
+      "desc": "Предложил(а) идею для BelekTok"
+    }
+  },
+  "custom_pets": [
+    {
+      "id": "my_pet_1",
+      "name": "Belek",
+      "icon_url": "https://raw.githubusercontent.com/co2mylove0-maker/belektok-badges/main/pet_2_ready.png"
+    },
+    {
+      "id": "konata",
+      "name": "Коната",
+      "icon_url": "https://raw.githubusercontent.com/co2mylove0-maker/belektok-badges/main/konata_ready.png"
+    }
+  ],
   "badges": {
-    "xiaomi_14t_user": ["creator", "cool", "vip"],
-    "f0giscoming": ["friend", "vasek"],
-    "same_070_": ["friend", "cool"]
+    "xiaomi_14t_user": [
+      "creator",
+      "cool",
+      "vip",
+      "idea"
+    ],
+    "f0giscoming": [
+      "friend",
+      "vasek"
+    ],
+    "same_070_": [
+      "friend",
+      "cool"
+    ]
   }
 }
