@@ -16,6 +16,11 @@
       "id": "konata",
       "name": "Коната",
       "icon_url": "https://raw.githubusercontent.com/co2mylove0-maker/belektok-badges/main/konata_ready.png"
+    },
+    {
+      "id": "vanila",
+      "name": "Ванилла",
+      "icon_url": "https://raw.githubusercontent.com/co2mylove0-maker/belektok-badges/main/face_white_outline_4px.png"
     }
   ],
   "badges": {
